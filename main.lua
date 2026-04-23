@@ -1,0 +1,1 @@
+print("Vexy Hub carregado!")
